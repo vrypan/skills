@@ -1,5 +1,5 @@
 ---
-name: code-security-review
+name: vet-code
 description: >-
   Review unfamiliar or third-party code (repos, scripts, packages, skills, MCP servers)
   for malicious or out-of-scope behavior before running it. Use for pre-run security
