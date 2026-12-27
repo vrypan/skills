@@ -4,6 +4,9 @@ description: >-
   Review unfamiliar or third-party code (repos, scripts, packages, skills, MCP servers)
   for malicious or out-of-scope behavior before running it. Use for pre-run security
   audits, dependency/install-hook checks, and commit-pinned repeat reviews.
+metadata:
+  version: "2.0.0"
+  replaces: "code-security-review"
 ---
 
 # Code Security Review
@@ -133,3 +136,7 @@ If asked to produce a reusable checklist document (rather than review specific c
 ## Boundaries
 
 This process improves confidence but does not guarantee safety — sufficiently sophisticated or well-hidden malicious code can evade manual inspection. Always pair source review with runtime isolation (Step 7). This skill is strictly for evaluating code defensively before running it, not for crafting or improving obfuscation, exploits, or evasion techniques — if a review surfaces evasion-oriented code, state that plainly rather than helping refine it.
+
+## Installing & Upgrading
+
+If asked to install, check, or upgrade this skill, follow [references/install-upgrade.md](./references/install-upgrade.md) (uses `metadata.version` and `metadata.replaces` to detect older or renamed installs and upgrade cleanly).
